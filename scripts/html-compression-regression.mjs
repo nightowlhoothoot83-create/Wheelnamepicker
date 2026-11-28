@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+const base=fs.readFileSync('worker-base.js','utf8');
+const baseUrl='data:text/javascript;base64,'+Buffer.from(base).toString('base64');
+const source=fs.readFileSync('_worker.js','utf8').replace('"./worker-base.js"',JSON.stringify(baseUrl));
+const {default:worker}=await import('data:text/javascript;base64,'+Buffer.from(source).toString('base64'));
+const html=fs.readFileSync('index.html','utf8');
+const response=await worker.fetch(new Request('https://wheelnamepicker.com.au/',{headers:{'Accept-Encoding':'gzip, br'}}),{ASSETS:{fetch:async()=>new Response(html,{headers:{'Content-Type':'text/html','Cache-Control':'no-transform','X-Frame-Options':'DENY'}})}});
+assert.equal(response.status,200);assert.doesNotMatch(response.headers.get('Cache-Control'),/no-transform/);assert.equal(response.headers.get('X-Frame-Options'),'DENY');assert.match(await response.text(),/id="spinBtn"/);
+const asset=new Response('image bytes',{headers:{'Content-Type':'image/webp','Cache-Control':'public, max-age=31536000, immutable, no-transform'}});
+assert.equal(await worker.fetch(new Request('https://wheelnamepicker.com.au/assets/perf/logo.webp'),{ASSETS:{fetch:async()=>asset}}),asset);
+console.log('HTML allows compression; asset policy, security headers and wheel control remain intact.');

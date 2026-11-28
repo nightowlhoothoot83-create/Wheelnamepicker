@@ -76,6 +76,8 @@ export default {
 
     const headers = new Headers(response.headers);
     headers.delete("content-length");
+    // HTML is unchanged by transport compression; retain asset policies upstream.
+    headers.set("Cache-Control", "no-cache, must-revalidate");
     headers.set("Content-Type", "text/html; charset=utf-8");
     headers.set("X-ADG-Footer-Downloads", "enforced-v1");
     if (url.pathname === "/") headers.set("X-ADG-Structured-Data", "org-schema-v1");
