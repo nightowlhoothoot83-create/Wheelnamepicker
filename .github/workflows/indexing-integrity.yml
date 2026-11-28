@@ -28,3 +28,5 @@ jobs:
 
       - name: Check wheel pointer and literal names
         run: node scripts/wheel-accuracy-regression.cjs
+      - name: Verify HTML compression policy
+        run: node scripts/html-compression-regression.mjs
