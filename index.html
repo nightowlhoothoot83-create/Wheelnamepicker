@@ -696,7 +696,7 @@ footer{background:var(--surf);border-top:1px solid rgba(240,192,64,.15);padding:
   </div>
   <div class="faq-item">
     <div class="faq-q" onclick="toggleFaq(this)">Can I save my custom lists? <span class="faq-arrow">▼</span></div>
-    <div class="faq-a"><p>Your custom list is saved in your browser's local storage while you're on the page. If you close the browser your list will be cleared.</p></div>
+    <div class="faq-a"><p>Your custom list stays in the current page’s memory. It is not saved in local storage or uploaded by the wheel. Refreshing or closing the page clears it, so keep your own copy if you want to reuse it.</p></div>
   </div>
   <div class="faq-item">
     <div class="faq-q" onclick="toggleFaq(this)">Can I turn off the sound effects? <span class="faq-arrow">▼</span></div>
@@ -729,7 +729,7 @@ footer{background:var(--surf);border-top:1px solid rgba(240,192,64,.15);padding:
 
 <!-- FOOTER -->
 </main>
-<footer>
+<section id="selection-examples" style="max-width:1100px;margin:0 auto;padding:32px 20px"><h2>Use the wheel with a real list</h2><h3>Take turns in a small class</h3><p>Start with one entry for each eligible student. With six entries, the first draw has six possible outcomes. Once a student is selected, that entry is removed from the active wheel, leaving five. Continue until everyone has had a turn, then use Reset All to restore the entries. A selected entry does not return automatically on the next spin.</p><h3>Choose dinner from options that work tonight</h3><p>Replace the starter meals with meals you have ingredients and time to cook. If there are four entries, each is one possible selection. Put each meal in once: two identical entries give that meal two positions. The wheel does not check allergies, cooking time or pantry stock.</p><h3>What the wheel remembers</h3><p>The current page keeps the list, uploaded pictures, pick history and removed entries in memory. Reloading the page loses those changes. Copy the original list before a session if you need to reuse it. The sound control affects this page’s audio; it does not save an account preference.</p><h3>Random does not mean evenly alternating</h3><p>A short sequence can look clustered. This browser-based wheel is for informal choices and turn-taking. Its animation is not an independently audited draw system. For regulated competitions, use a process suited to the applicable rules rather than treating a screenshot as proof of fairness.</p></section><footer>
   <div class="foot-inner">
 
     <!-- ADG HEADER -->
@@ -836,6 +836,8 @@ const MODES = [
   { id:"custom",  label:"⚡ Custom / Picture Wheel", color:"#a78bfa", items:[] },
 ];
 
+function escapeWheelText(value){return String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function wheelIndexAtPointer(angle,count){const turn=Math.PI*2;const relative=((3*Math.PI/2-angle)%turn+turn)%turn;return Math.floor(relative/(turn/count))%count;}
 function toItemObjs(arr){ return arr.map(t => ({text:t, img:null})); }
 
 let currentMode = MODES[0];
@@ -1043,8 +1045,7 @@ function spinWheel() {
 
       const activeItems = items.filter((_,i) => !pickedItems.has(i));
       const sliceAngle = (Math.PI * 2) / activeItems.length;
-      const normalised = ((-(currentAngle % (Math.PI*2)) + Math.PI*2 + Math.PI/2) % (Math.PI*2) + Math.PI*2) % (Math.PI*2);
-      const winIndex = Math.floor(normalised / sliceAngle) % activeItems.length;
+      const winIndex = wheelIndexAtPointer(currentAngle, activeItems.length);
       pickResult(winIndex);
     }
   }
@@ -1095,7 +1096,7 @@ function renderItems() {
   }
   list.innerHTML = items.map((item, i) => `
     <div class="item-row ${pickedItems.has(i) ? 'picked' : ''}">
-      <span class="item-left">${item.img ? `<img class="item-thumb" src="${item.img}" alt="${item.text}"/>` : ''}<span>${item.text}</span></span>
+      <span class="item-left">${item.img ? `<img class="item-thumb" src="${item.img}" alt="${escapeWheelText(item.text)}"/>` : ''}<span>${escapeWheelText(item.text)}</span></span>
       <button class="del" onclick="deleteItem(${i})">×</button>
     </div>
   `).join("");
@@ -1162,7 +1163,7 @@ function renderHistory() {
   }
   list.innerHTML = history.map(h => `
     <div class="history-item">
-      <span class="hi-name">${h.name}</span>
+      <span class="hi-name">${escapeWheelText(h.name)}</span>
       <span class="hi-time">${h.time}</span>
     </div>
   `).join("");
@@ -1462,8 +1463,7 @@ function spinWheel() {
 
       const activeItems = items.filter((_,i) => !pickedItems.has(i));
       const sliceAngle = (Math.PI * 2) / activeItems.length;
-      const normalised = ((-(currentAngle % (Math.PI*2)) + Math.PI*2 + Math.PI/2) % (Math.PI*2) + Math.PI*2) % (Math.PI*2);
-      const winIndex = Math.floor(normalised / sliceAngle) % activeItems.length;
+      const winIndex = wheelIndexAtPointer(currentAngle, activeItems.length);
       pickResult(winIndex);
     }
   }
@@ -1514,7 +1514,7 @@ function renderItems() {
   }
   list.innerHTML = items.map((item, i) => `
     <div class="item-row ${pickedItems.has(i) ? 'picked' : ''}">
-      <span class="item-left">${item.img ? `<img class="item-thumb" src="${item.img}" alt="${item.text}"/>` : ''}<span>${item.text}</span></span>
+      <span class="item-left">${item.img ? `<img class="item-thumb" src="${item.img}" alt="${escapeWheelText(item.text)}"/>` : ''}<span>${escapeWheelText(item.text)}</span></span>
       <button class="del" onclick="deleteItem(${i})">×</button>
     </div>
   `).join("");
@@ -1581,7 +1581,7 @@ function renderHistory() {
   }
   list.innerHTML = history.map(h => `
     <div class="history-item">
-      <span class="hi-name">${h.name}</span>
+      <span class="hi-name">${escapeWheelText(h.name)}</span>
       <span class="hi-time">${h.time}</span>
     </div>
   `).join("");

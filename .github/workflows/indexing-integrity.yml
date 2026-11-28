@@ -26,3 +26,5 @@ jobs:
       - name: Verify served wording and privacy descriptions
         run: node scripts/served-content-regression.mjs
 
+      - name: Check wheel pointer and literal names
+        run: node scripts/wheel-accuracy-regression.cjs
