@@ -28,6 +28,7 @@
     localStorage.setItem(key, value);
     banner().style.display = "none";
     if (value === "accepted") loadAds();
+    else if (document.querySelector('script[src*="pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"]')) window.location.reload();
   }
 
   function addSettingsButton() {
