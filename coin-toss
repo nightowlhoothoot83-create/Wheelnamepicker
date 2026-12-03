@@ -339,10 +339,6 @@ footer{background:var(--surf);border-top:1px solid rgba(240,192,64,.15);padding:
       <div class="coin-result" id="coinResult">Tap to flip</div>
       <button class="mini-btn coin-btn" onclick="flipCoin()">Flip the Coin</button>
     </div>
-    <div class="content-section" style="max-width:100%;padding:32px 0 0">
-      <h3>How to Use the Coin Flip</h3>
-      <p>Assign your two options to Heads and Tails, then tap "Flip the Coin" for an immediate result. Use it for casual choices, classroom probability activities, games and turn order. No sign up or download is required.</p>
-    </div>
   </div>
 </div>
 
