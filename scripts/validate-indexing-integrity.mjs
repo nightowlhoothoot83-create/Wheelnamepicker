@@ -7,6 +7,14 @@ const walk=p=>fs.readdirSync(p,{withFileTypes:true}).flatMap(e=>e.name==='.git'?
 const files=walk('.');
 for(const file of files){
   const s=fs.readFileSync(file,'utf8');
+  // Pages uses the root error document to disable its SPA fallback.
+  if (file === '404.html') {
+    if (!s.includes('<meta name="robots" content="noindex">') ||
+        !s.includes('<a href="/">') || /<script|rel="canonical"/i.test(s)) {
+      fail.push('404.html: expected a static noindex error page with a home link');
+    }
+    continue;
+  }
   if(/href=["'][^"']*\.html/i.test(s))fail.push(`${file}: internal .html link`);
   if(/url:\s*["'][^"']*\.html|location\.href=["'][^"']*\.html/i.test(s))fail.push(`${file}: scripted .html link`);
   if(!/<link\b[^>]*rel=["']canonical["'][^>]*href=["']https:\/\/wheelnamepicker\.com\.au\//i.test(s))fail.push(`${file}: missing absolute canonical`);
