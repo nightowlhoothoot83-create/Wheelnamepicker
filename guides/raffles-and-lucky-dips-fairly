@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Running Raffles and Lucky Dips Fairly | Wheel Name Picker</title>
+<meta name="description" content="How to run a community raffle or lucky dip transparently: worked 1-in-N odds, the duplicate and weighted-entry traps, and checking local rules for real raffles.">
+<meta name="author" content="Emma James">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://wheelnamepicker.com.au/guides/raffles-and-lucky-dips-fairly">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Running Raffles and Lucky Dips Fairly">
+<meta property="og:description" content="How to run a community raffle or lucky dip transparently: worked 1-in-N odds, the duplicate and weighted-entry traps, and checking local rules for real raffles.">
+<meta property="og:url" content="https://wheelnamepicker.com.au/guides/raffles-and-lucky-dips-fairly">
+<meta property="og:site_name" content="Wheel Name Picker">
+<link rel="stylesheet" href="/assets/value-pages.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","name":"Running Raffles and Lucky Dips Fairly","headline":"Running Raffles and Lucky Dips Fairly","description":"How to run a community raffle or lucky dip transparently: worked 1-in-N odds, the duplicate and weighted-entry traps, and checking local rules for real raffles.","url":"https://wheelnamepicker.com.au/guides/raffles-and-lucky-dips-fairly","author":{"@type":"Person","name":"Emma James"},"datePublished":"2026-12-16","dateModified":"2026-12-16","publisher":{"@id":"https://ascensiondigitalgroup.com/#org"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Wheel Name Picker","item":"https://wheelnamepicker.com.au/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://wheelnamepicker.com.au/guides/"},{"@type":"ListItem","position":3,"name":"Running Raffles and Lucky Dips Fairly","item":"https://wheelnamepicker.com.au/guides/raffles-and-lucky-dips-fairly"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is a screen draw as fair as pulling a ticket from a hat?","acceptedAnswer":{"@type":"Answer","text":"For informal draws, yes, provided the entry list is complete, checked for duplicates, and the draw happens where people can see it. Formal or regulated draws may require specific approved methods."}},{"@type":"Question","name":"Someone bought tickets under two different names. Is that a problem?","acceptedAnswer":{"@type":"Answer","text":"Only if your rules said one entry per person. If tickets are sold per ticket, three tickets are three chances however they are labelled \u2014 say which system you are using up front."}},{"@type":"Question","name":"What if the same person wins two prizes?","acceptedAnswer":{"@type":"Answer","text":"Decide before the draw. Either a winning ticket stays in for later prizes or it comes out. Both are defensible; changing the rule mid-draw is not."}}]}]</script>
+<style id="adg-wheel-shell-fix">
+.hero-logo{width:min(160px,55vw)!important;height:auto!important;object-fit:contain!important;aspect-ratio:auto!important}
+.nav-logo img{width:auto!important;height:44px!important;object-fit:contain!important}
+.usecase-card,.tool-card,.mini-tool-card,.info-card,.card,.panel,.related-card{background:linear-gradient(145deg,rgba(26,26,46,.96),rgba(18,18,30,.96))!important;border-color:rgba(124,58,237,.34)!important;box-shadow:0 8px 28px rgba(0,0,0,.18),0 0 18px rgba(0,212,232,.08),0 0 14px rgba(124,58,237,.08)!important}
+.usecase-card:hover,.tool-card:hover,.mini-tool-card:hover,.info-card:hover,.card:hover,.panel:hover,.related-card:hover{border-color:rgba(0,212,232,.46)!important;box-shadow:0 10px 30px rgba(0,0,0,.22),0 0 22px rgba(0,212,232,.12),0 0 18px rgba(124,58,237,.10)!important}
+button,.mini-btn,.spin-btn,.nav-badge,.rs-support-btn,.email{box-shadow:0 0 16px rgba(124,58,237,.16)}
+.foot-adg-header{width:100%!important;max-width:none!important;text-align:center!important}
+.foot-adg-header a{display:block!important;width:100%!important;max-width:none!important}
+.foot-adg-logo{display:block!important;width:220px!important;max-width:220px!important;max-height:none!important;height:auto!important;object-fit:contain!important;border-radius:12px!important;margin:0 auto 20px!important;filter:drop-shadow(0 0 16px rgba(6,214,255,.3))!important}
+.adg-generated-footer{background:#080811;border-top:1px solid rgba(255,255,255,.08);padding:32px 20px;text-align:center;color:#8b89a8}
+@media(max-width:768px){nav,.card,.tool-card,.info-card,.wheel-wrap{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}.usecase-card,.tool-card,.mini-tool-card,.info-card,.card,.panel,.related-card{box-shadow:0 6px 18px rgba(0,0,0,.18),0 0 10px rgba(124,58,237,.06)!important}button,.mini-btn,.spin-btn,.nav-badge,.rs-support-btn,.email{box-shadow:0 0 10px rgba(124,58,237,.12)}.foot-adg-logo{width:min(220px,70vw)!important;max-width:220px!important}}
+</style>
+</head>
+<body>
+<div class="top"><div class="nav"><a class="brand" href="/">Wheel Name Picker</a><div class="links"><a href="/guides/">Guides</a><a href="/random-number-picker">Number Picker</a><a href="/student-picker">Student Picker</a><a href="/guides/probability-activities">Probability Activities</a></div></div></div>
+<header class="hero">
+<span class="badge">Guide</span>
+<h1>Running Raffles and Lucky Dips Fairly</h1>
+<p>A raffle only feels fair when everyone can see how the winner was chosen. The maths is simple, the traps are mostly accidental, and a bit of transparency up front saves arguments later.</p>
+</header>
+<p class="byline">By <a href="/about">Emma James</a> · Lockyer Valley, Queensland · Updated 16 December 2026</p>
+<main class="wrap">
+<div class="article" data-guide-update="2026-12-16">
+<section><h2>Start by saying the rules out loud</h2>
+<p>Before a single ticket is sold, write down the basics where everyone can see them: what the prize is, when the draw happens, how the winner is picked, and what happens if the winner is not there. It sounds formal for a school fete or a footy club meat tray, but most raffle grumbles come from rules that were only ever in the organiser's head. If the draw will use a screen instead of a hat, say so, and do the draw where people can watch it happen.</p>
+<p>For a casual lucky dip or a classroom prize draw, the <a href="/lucky-dip">lucky dip</a> tool or the <a href="/random-number-picker">random number picker</a> works well — enter the ticket numbers or names once, draw in front of everyone, and show the result.</p></section>
+<figure class="guide-figure">
+<svg viewBox="0 0 480 215" width="100%" height="auto" role="img" aria-label="Diagram of one hundred and twenty raffle tickets with three tickets highlighted">
+<title>Diagram of one hundred and twenty raffle tickets with three tickets highlighted</title>
+<desc>A raffle pool of one hundred and twenty tickets. Three tickets belonging to one buyer are highlighted in gold, giving that buyer three chances in one hundred and twenty, which simplifies to one in forty.</desc>
+<rect width="480" height="215" rx="16" fill="#12121e"/>
+<rect x="30" y="40" width="96" height="44" rx="12" fill="#25213d" stroke="#7c3aed"/><text x="78" y="68" text-anchor="middle" font-size="15" font-weight="bold" fill="#f0eeff">120 tickets</text>
+<rect x="142" y="40" width="96" height="44" rx="12" fill="#f0c040" stroke="#7c3aed"/><text x="190" y="68" text-anchor="middle" font-size="15" font-weight="bold" fill="#0a0a12">3 are yours</text>
+<rect x="254" y="40" width="96" height="44" rx="12" fill="#25213d" stroke="#7c3aed"/><text x="302" y="68" text-anchor="middle" font-size="15" font-weight="bold" fill="#f0eeff">117 others</text>
+<rect x="366" y="40" width="96" height="44" rx="12" fill="#25213d" stroke="#7c3aed"/><text x="414" y="68" text-anchor="middle" font-size="15" font-weight="bold" fill="#f0eeff">1 prize</text>
+<rect x="30" y="102" width="96" height="44" rx="12" fill="#25213d" stroke="#7c3aed"/><text x="78" y="130" text-anchor="middle" font-size="15" font-weight="bold" fill="#f0eeff">3 ÷ 120</text>
+<rect x="142" y="102" width="96" height="44" rx="12" fill="#25213d" stroke="#7c3aed"/><text x="190" y="130" text-anchor="middle" font-size="15" font-weight="bold" fill="#f0eeff">= 1 ÷ 40</text>
+<rect x="254" y="102" width="96" height="44" rx="12" fill="#f0c040" stroke="#7c3aed"/><text x="302" y="130" text-anchor="middle" font-size="15" font-weight="bold" fill="#0a0a12">= 2.5%</text>
+<rect x="366" y="102" width="96" height="44" rx="12" fill="#25213d" stroke="#7c3aed"/><text x="414" y="130" text-anchor="middle" font-size="15" font-weight="bold" fill="#f0eeff">per draw</text>
+<text x="240" y="195" text-anchor="middle" font-size="15" fill="#f0eeff">Three tickets in 120 = a 1 in 40 chance</text>
+</svg>
+<figcaption>Your odds are your tickets divided by every ticket in the draw: 3 in 120 simplifies to 1 in 40, or 2.5%. Diagram by Emma James.</figcaption>
+</figure>
+<section><h2>The worked odds: 1 in N</h2>
+<p>Imagine a community raffle in Laidley that sells 120 tickets for one prize. A single ticket has a 1 in 120 chance, which is about 0.83%. If you buy three tickets, your chance is 3 in 120. Divide top and bottom by three and that simplifies to 1 in 40, or 2.5%. Buying more tickets helps in exact proportion — ten tickets would be 10 in 120, or 1 in 12 — but it never turns a long shot into a sure thing.</p>
+<p>Multiple prizes change the picture a little. With three prizes drawn without replacement from those 120 tickets, three tickets give you about a 7.4% chance of winning at least one prize — a bit less than three separate 2.5% chances added together, because once your ticket wins, it leaves the pool. Publishing the ticket count after sales close lets anyone check these numbers for themselves, which is exactly the point.</p></section>
+<section><h2>The duplicate trap</h2>
+<p>The most common fairness mistake is not cheating; it is a duplicated name. Suppose 60 people enter a lucky dip once each, but one name is accidentally pasted into the list twice. The pool now has 61 entries. Everyone else has a 1 in 61 chance, about 1.6%, while the duplicated person quietly holds 2 in 61, about 3.3% — double the chance, through a copy-and-paste slip.</p>
+<p>Weighted entries are the deliberate version of the same thing: giving some entries extra weight on purpose, such as bonus entries for early birds. That can be perfectly legitimate, but only if it is announced before people enter. Secret weighting, even with good intentions like favouring a volunteer, destroys trust the moment it surfaces. Our guide on <a href="/guides/random-selection">how random selection works</a> covers duplicates and pools in more detail.</p>
+<ul>
+<li><strong>Check the list before the draw</strong> — sort it and eyeball for repeats.</li>
+<li><strong>Count entries out loud</strong> and compare with tickets sold.</li>
+<li><strong>Draw once, in public.</strong> Re-drawing because the winner is absent or unpopular undoes the whole exercise.</li>
+<li><strong>Keep the list.</strong> A screenshot of the pool and result settles questions later.</li>
+</ul></section>
+<section><h2>A note on real raffles</h2>
+<p>This guide is general information for informal draws, not legal advice. Raffles that raise money can be regulated, and the rules differ between states and territories — in Queensland, for example, charitable gaming has its own requirements around who can run a raffle, ticket details and prize values. Before running a real fundraising raffle, check the current rules with your state regulator or your organisation's governing body. A hat draw at a family barbecue is one thing; selling tickets to the public is another.</p></section>
+<section><h2>Frequently asked questions</h2>
+<h3>Is a screen draw as fair as pulling a ticket from a hat?</h3>
+<p>For informal draws, yes, provided the entry list is complete, checked for duplicates, and the draw happens where people can see it. Formal or regulated draws may require specific approved methods.</p>
+<h3>Someone bought tickets under two different names. Is that a problem?</h3>
+<p>Only if your rules said one entry per person. If tickets are sold per ticket, three tickets are three chances however they are labelled — say which system you are using up front.</p>
+<h3>What if the same person wins two prizes?</h3>
+<p>Decide before the draw. Either a winning ticket stays in for later prizes or it comes out. Both are defensible; changing the rule mid-draw is not.</p></section>
+<section><h2>Try it</h2><div class="cards">
+<a class="card" href="/lucky-dip">Lucky Dip<span>Draw a name or number from your list.</span></a>
+<a class="card" href="/random-number-picker">Random Number Picker<span>Draw ticket numbers, with or without repeats.</span></a>
+<a class="card" href="/guides/probability-activities">Probability Activities<span>Coin, dice and spinner activities with tallies.</span></a>
+</div></section>
+</div>
+</main>
+<footer class="footer"><div class="foot-adg-header" data-adg-approved-footer="true" style="text-align:center;margin:0 auto 24px">
+<a href="https://ascensiondigitalgroup.com" target="_blank" rel="noopener"><img src="/assets/perf/ascension-digital.webp" alt="Ascension Digital Group" class="foot-adg-logo" width="440" height="440" loading="lazy" decoding="async"></a>
+<p class="foot-adg-tagline">Part of the Ascension Digital Group ecosystem</p>
+</div><a href="/guides/">Guides</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact/">Contact</a><p>© 2026 Wheel Name Picker · Ascension Digital Group</p><div class="foot-adg-downloads" style="display:flex;justify-content:center;margin:18px auto"><a href="https://ascensiondigitalgroup.com" target="_blank" rel="noopener" title="ADG Downloads" data-adg-downloads="true"><img src="/assets/perf/logo-adg-downloads.webp" alt="ADG Downloads" width="52" height="52" loading="lazy" decoding="async"></a></div></footer>
+</body>
+</html>
