@@ -312,6 +312,7 @@ footer{background:var(--surf);border-top:1px solid rgba(240,192,64,.15);padding:
     <a href="#mini-tools">Coin / Dice / Lotto</a>
     <a href="#how-to-use">How to Use</a>
     <a href="#faq">FAQ</a>
+    <a href="/guides/">Guides</a>
     <a href="/about">About</a>
   </div>
   <div class="nav-right">
@@ -330,7 +331,7 @@ footer{background:var(--surf);border-top:1px solid rgba(240,192,64,.15);padding:
   <script>try{(adsbygoogle = window.adsbygoogle || []).push({});}catch(e){}</script>
 </div>
 
-<div class="mini-tools" style="padding-top:0">
+<span id="spinner"></span><span id="mini-tools"></span><div class="mini-tools" style="padding-top:0">
   <div class="mini-grid" style="grid-template-columns:1fr;max-width:420px;margin:0 auto">
     <div class="mini-card" id="coin-toss">
       <h3>🪙 Coin Toss</h3>
@@ -342,7 +343,7 @@ footer{background:var(--surf);border-top:1px solid rgba(240,192,64,.15);padding:
   </div>
 </div>
 
-<div class="content-section" id="coin-flip-guide">
+<span id="how-to-use"></span><div class="content-section" id="coin-flip-guide">
   <h2>How to Use the Online Coin Flip</h2>
   <p>A coin flip is useful when you have exactly two acceptable options. Decide which option will be Heads and which will be Tails before flipping, then select <strong>Flip the Coin</strong>. The animated coin lands on one side and the result is shown on screen. Flip again whenever you need a new independent result.</p>
   <ol>
@@ -380,6 +381,7 @@ footer{background:var(--surf);border-top:1px solid rgba(240,192,64,.15);padding:
   </div>
 </div>
 
+<div class="content-section" id="faq" data-faq="2026-12-15"><h2>Frequently Asked Questions</h2><details style="border:1px solid var(--bdr);border-radius:12px;padding:14px 18px;margin:10px 0"><summary style="cursor:pointer;font-weight:700">Is the coin flip really 50/50?</summary><p style="margin-top:10px">Each flip is generated as an even heads-or-tails result, independent of the flips before it. Short runs often look lopsided — 7 heads in 10 flips is unremarkable — and even out only over many flips.</p></details><details style="border:1px solid var(--bdr);border-radius:12px;padding:14px 18px;margin:10px 0"><summary style="cursor:pointer;font-weight:700">What should I decide before flipping?</summary><p style="margin-top:10px">Agree what heads and tails each mean before you flip, and whether it is a single flip or best of three. Settling the rules first stops the result being argued about afterwards.</p></details><details style="border:1px solid var(--bdr);border-radius:12px;padding:14px 18px;margin:10px 0"><summary style="cursor:pointer;font-weight:700">Can I use this instead of a yes/no picker?</summary><p style="margin-top:10px">Yes, they do the same job. A coin suits turn order and sporting-style calls; the <a href="/yes-no-picker">yes/no picker</a> labels the answer directly.</p></details><p>Want the thinking behind fair picks? Read our <a href="/guides/">guides to random selection, classroom picking and probability</a>.</p></div>
 <footer>
   <div class="foot-inner">
 
@@ -428,6 +430,7 @@ footer{background:var(--surf);border-top:1px solid rgba(240,192,64,.15);padding:
 
     <div class="foot-bottom">
       <div class="foot-nav-links">
+        <a href="/guides/">Guides</a>
         <a href="/about">About</a>
         <a href="/privacy">Privacy Policy</a>
         <a href="/terms">Terms of Use</a>

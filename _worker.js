@@ -62,6 +62,8 @@ export function ensureAdgDownloadsFooter(html) {
 
 export default {
   async fetch(request, env, ctx) {
+    const reqUrl = new URL(request.url);
+    if (reqUrl.pathname === "/coin-flip" || reqUrl.pathname === "/coin-flip/") { reqUrl.pathname = "/coin-toss"; return Response.redirect(reqUrl.href, 301); }
     const response = await baseWorker.fetch(request, env, ctx);
     const url = new URL(request.url);
     const contentType = response.headers.get("content-type") || "";
