@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fair Team Picking Without the Last-Picked Problem | Wheel Name Picker</title>
+<meta name="description" content="How to split netball and PE teams fairly: random versus balanced picking, a worked example with 18 players, and how to avoid the harm of being picked last.">
+<meta name="author" content="Emma James">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://wheelnamepicker.com.au/guides/fair-team-picking">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Fair Team Picking Without the Last-Picked Problem">
+<meta property="og:description" content="How to split netball and PE teams fairly: random versus balanced picking, a worked example with 18 players, and how to avoid the harm of being picked last.">
+<meta property="og:url" content="https://wheelnamepicker.com.au/guides/fair-team-picking">
+<meta property="og:site_name" content="Wheel Name Picker">
+<link rel="stylesheet" href="/assets/value-pages.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","name":"Fair Team Picking Without the Last-Picked Problem","headline":"Fair Team Picking Without the Last-Picked Problem","description":"How to split netball and PE teams fairly: random versus balanced picking, a worked example with 18 players, and how to avoid the harm of being picked last.","url":"https://wheelnamepicker.com.au/guides/fair-team-picking","author":{"@type":"Person","name":"Emma James"},"datePublished":"2026-12-16","dateModified":"2026-12-16","publisher":{"@id":"https://ascensiondigitalgroup.com/#org"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Wheel Name Picker","item":"https://wheelnamepicker.com.au/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://wheelnamepicker.com.au/guides/"},{"@type":"ListItem","position":3,"name":"Fair Team Picking Without the Last-Picked Problem","item":"https://wheelnamepicker.com.au/guides/fair-team-picking"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is a random split really fair if one team ends up stronger?","acceptedAnswer":{"@type":"Answer","text":"It is fair in process \u2014 everyone had the same chance \u2014 but the game may still be uneven. Banding players by experience before shuffling keeps the fairness and improves the match."}},{"@type":"Question","name":"What if numbers do not divide evenly?","acceptedAnswer":{"@type":"Answer","text":"With 17 players, one team has nine and the other eight. Rotate who has the extra player, or make the spare player a rotating sub so the short team is not disadvantaged all game."}},{"@type":"Question","name":"Should friends be kept together?","acceptedAnswer":{"@type":"Answer","text":"Occasionally, sure, but not as a rule. Playing alongside different teammates is part of junior sport, and guaranteed pairings quickly become their own kind of picking order."}}]}]</script>
+<style id="adg-wheel-shell-fix">
+.hero-logo{width:min(160px,55vw)!important;height:auto!important;object-fit:contain!important;aspect-ratio:auto!important}
+.nav-logo img{width:auto!important;height:44px!important;object-fit:contain!important}
+.usecase-card,.tool-card,.mini-tool-card,.info-card,.card,.panel,.related-card{background:linear-gradient(145deg,rgba(26,26,46,.96),rgba(18,18,30,.96))!important;border-color:rgba(124,58,237,.34)!important;box-shadow:0 8px 28px rgba(0,0,0,.18),0 0 18px rgba(0,212,232,.08),0 0 14px rgba(124,58,237,.08)!important}
+.usecase-card:hover,.tool-card:hover,.mini-tool-card:hover,.info-card:hover,.card:hover,.panel:hover,.related-card:hover{border-color:rgba(0,212,232,.46)!important;box-shadow:0 10px 30px rgba(0,0,0,.22),0 0 22px rgba(0,212,232,.12),0 0 18px rgba(124,58,237,.10)!important}
+button,.mini-btn,.spin-btn,.nav-badge,.rs-support-btn,.email{box-shadow:0 0 16px rgba(124,58,237,.16)}
+.foot-adg-header{width:100%!important;max-width:none!important;text-align:center!important}
+.foot-adg-header a{display:block!important;width:100%!important;max-width:none!important}
+.foot-adg-logo{display:block!important;width:220px!important;max-width:220px!important;max-height:none!important;height:auto!important;object-fit:contain!important;border-radius:12px!important;margin:0 auto 20px!important;filter:drop-shadow(0 0 16px rgba(6,214,255,.3))!important}
+.adg-generated-footer{background:#080811;border-top:1px solid rgba(255,255,255,.08);padding:32px 20px;text-align:center;color:#8b89a8}
+@media(max-width:768px){nav,.card,.tool-card,.info-card,.wheel-wrap{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}.usecase-card,.tool-card,.mini-tool-card,.info-card,.card,.panel,.related-card{box-shadow:0 6px 18px rgba(0,0,0,.18),0 0 10px rgba(124,58,237,.06)!important}button,.mini-btn,.spin-btn,.nav-badge,.rs-support-btn,.email{box-shadow:0 0 10px rgba(124,58,237,.12)}.foot-adg-logo{width:min(220px,70vw)!important;max-width:220px!important}}
+</style>
+</head>
+<body>
+<div class="top"><div class="nav"><a class="brand" href="/">Wheel Name Picker</a><div class="links"><a href="/guides/">Guides</a><a href="/random-number-picker">Number Picker</a><a href="/student-picker">Student Picker</a><a href="/guides/probability-activities">Probability Activities</a></div></div></div>
+<header class="hero">
+<span class="badge">Guide</span>
+<h1>Fair Team Picking Without the Last-Picked Problem</h1>
+<p>Picking teams in front of everyone has a way of ranking kids out loud. A random split fixes the ranking — but pure random can still stack one side. Here is how to get both fairness and a decent game.</p>
+</header>
+<p class="byline">By <a href="/about">Emma James</a> · Lockyer Valley, Queensland · Updated 16 December 2026</p>
+<main class="wrap">
+<div class="article" data-guide-update="2026-12-16">
+<section><h2>Why captains picking in turn hurts</h2>
+<p>Most adults can still remember standing in a line while two captains worked through the group. The order was never just about sport. Everyone watching could read it as a ranking of who was wanted, and the last two or three children left standing knew exactly where they sat. That sting is the real problem with captain-picks, and it lands hardest on the kids who already feel unsure about PE.</p>
+<p>A random team picker removes the public ranking completely. Nobody chose you last; a tool shuffled the list. For a lot of children that small change is the difference between dreading sport and just getting on with the game. Try it with the <a href="/team-picker">team picker</a>: paste the names in, choose how many teams you need, and let the split happen in seconds.</p></section>
+<figure class="guide-figure">
+<svg viewBox="0 0 480 215" width="100%" height="auto" role="img" aria-label="Diagram of eighteen players split into two teams of nine with experienced players shared evenly">
+<title>Diagram of eighteen players split into two teams of nine with experienced players shared evenly</title>
+<desc>Eighteen players split into Team A and Team B, nine players each. Six experienced players, shown in gold, are shared three and three so neither team is stacked.</desc>
+<rect width="480" height="215" rx="16" fill="#12121e"/>
+<rect x="30" y="40" width="96" height="44" rx="12" fill="#25213d" stroke="#7c3aed"/><text x="78" y="68" text-anchor="middle" font-size="15" font-weight="bold" fill="#f0eeff">Team A · 9</text>
+<rect x="142" y="40" width="96" height="44" rx="12" fill="#f0c040" stroke="#7c3aed"/><text x="190" y="68" text-anchor="middle" font-size="15" font-weight="bold" fill="#0a0a12">3 experienced</text>
+<rect x="254" y="40" width="96" height="44" rx="12" fill="#25213d" stroke="#7c3aed"/><text x="302" y="68" text-anchor="middle" font-size="15" font-weight="bold" fill="#f0eeff">6 learning</text>
+<rect x="366" y="40" width="96" height="44" rx="12" fill="#25213d" stroke="#7c3aed"/><text x="414" y="68" text-anchor="middle" font-size="15" font-weight="bold" fill="#f0eeff">9 total</text>
+<rect x="30" y="102" width="96" height="44" rx="12" fill="#25213d" stroke="#7c3aed"/><text x="78" y="130" text-anchor="middle" font-size="15" font-weight="bold" fill="#f0eeff">Team B · 9</text>
+<rect x="142" y="102" width="96" height="44" rx="12" fill="#f0c040" stroke="#7c3aed"/><text x="190" y="130" text-anchor="middle" font-size="15" font-weight="bold" fill="#0a0a12">3 experienced</text>
+<rect x="254" y="102" width="96" height="44" rx="12" fill="#25213d" stroke="#7c3aed"/><text x="302" y="130" text-anchor="middle" font-size="15" font-weight="bold" fill="#f0eeff">6 learning</text>
+<rect x="366" y="102" width="96" height="44" rx="12" fill="#25213d" stroke="#7c3aed"/><text x="414" y="130" text-anchor="middle" font-size="15" font-weight="bold" fill="#f0eeff">9 total</text>
+<text x="240" y="195" text-anchor="middle" font-size="15" fill="#f0eeff">18 players ÷ 2 teams = 9 each, experience shared 3 and 3</text>
+</svg>
+<figcaption>Random split, balanced on purpose: nine a side, with the six experienced players shared three and three instead of left to luck. Diagram by Emma James.</figcaption>
+</figure>
+<section><h2>Random is fair, but fair is not always balanced</h2>
+<p>Here is the catch. Random means every player had the same chance of landing on either team. It does not promise the two teams will be evenly matched. If six of your eighteen players are experienced netballers and the other twelve are still learning, a pure shuffle will sometimes put five or six of the experienced players on the same side. The maths: that lopsided 5–1 or 6–0 split happens about 13% of the time — roughly one game in eight. Nobody cheated, but the game that follows is usually a blowout, and blowouts are boring for the winners too.</p>
+<p>The fix used by plenty of junior coaches is a seeded shuffle. Sort players quietly into rough bands — experienced, middle, learning — then shuffle within each band and deal them out evenly. With six experienced players, three go to each team. The result is still random within each band, nobody was publicly ranked, and the teams start roughly even.</p></section>
+<section><h2>Worked example: 18 players at Saturday netball</h2>
+<p>Picture a junior netball squad in Gatton with 18 players at training, splitting into two teams of nine for a practice game. Eighteen divided by two is nine a side, so nobody sits out. Two friends ask whether they will end up together. Once the first friend is placed, eight of the remaining seventeen spots are on her team, so the chance they land together is 8 in 17, about 47%. The chance they face each other is 9 in 17, about 53% — slightly more likely, which surprises most people.</p>
+<p>Now add the bands. Six experienced players shared three and three, twelve learners shared six and six. Each team has nine players with the same mix. If instead you need three smaller teams for a drill, eighteen divided by three is six a side, and the experienced players split two, two and two. Same idea, different numbers.</p></section>
+<section><h2>Keeping it kind in practice</h2>
+<ul>
+<li><strong>Shuffle before anyone lines up.</strong> Announce teams as finished lists, not as a picking order.</li>
+<li><strong>Re-shuffle next week.</strong> Fixed teams harden into labels; fresh teams keep friendships wider.</li>
+<li><strong>Swap quietly if needed.</strong> If a split still looks uneven, swap two similar players without a speech about why.</li>
+<li><strong>Let kids opt into roles.</strong> Some children would rather umpire, score or run the warm-up — that is participation too.</li>
+</ul>
+<p>For classroom groups rather than sport, the same thinking applies in our guide to <a href="/guides/classroom-fair-picking">using random student pickers fairly</a>, and the <a href="/student-picker">student picker</a> handles one-name-at-a-time draws.</p></section>
+<section><h2>Frequently asked questions</h2>
+<h3>Is a random split really fair if one team ends up stronger?</h3>
+<p>It is fair in process — everyone had the same chance — but the game may still be uneven. Banding players by experience before shuffling keeps the fairness and improves the match.</p>
+<h3>What if numbers do not divide evenly?</h3>
+<p>With 17 players, one team has nine and the other eight. Rotate who has the extra player, or make the spare player a rotating sub so the short team is not disadvantaged all game.</p>
+<h3>Should friends be kept together?</h3>
+<p>Occasionally, sure, but not as a rule. Playing alongside different teammates is part of junior sport, and guaranteed pairings quickly become their own kind of picking order.</p></section>
+<section><h2>Try it</h2><div class="cards">
+<a class="card" href="/team-picker">Team Picker<span>Split a list into even teams in seconds.</span></a>
+<a class="card" href="/guides/random-selection">How Random Selection Works<span>Pools, equal chance and duplicates explained.</span></a>
+<a class="card" href="/guides/classroom-fair-picking">Classroom Fair Picking<span>Think time, opt-outs and deliberate grouping.</span></a>
+</div></section>
+</div>
+</main>
+<footer class="footer"><div class="foot-adg-header" data-adg-approved-footer="true" style="text-align:center;margin:0 auto 24px">
+<a href="https://ascensiondigitalgroup.com" target="_blank" rel="noopener"><img src="/assets/perf/ascension-digital.webp" alt="Ascension Digital Group" class="foot-adg-logo" width="440" height="440" loading="lazy" decoding="async"></a>
+<p class="foot-adg-tagline">Part of the Ascension Digital Group ecosystem</p>
+</div><a href="/guides/">Guides</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact/">Contact</a><p>© 2026 Wheel Name Picker · Ascension Digital Group</p><div class="foot-adg-downloads" style="display:flex;justify-content:center;margin:18px auto"><a href="https://ascensiondigitalgroup.com" target="_blank" rel="noopener" title="ADG Downloads" data-adg-downloads="true"><img src="/assets/perf/logo-adg-downloads.webp" alt="ADG Downloads" width="52" height="52" loading="lazy" decoding="async"></a></div></footer>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chores Without the Argument: Fair Rotations That Stick | Wheel Name Picker</title>
+<meta name="description" content="Household chore fairness over weeks: rotation maths, a kids and house-share scenario, and when a random chore picker beats a fixed roster.">
+<meta name="author" content="Emma James">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://wheelnamepicker.com.au/guides/chores-without-the-argument">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Chores Without the Argument: Fair Rotations That Stick">
+<meta property="og:description" content="Household chore fairness over weeks: rotation maths, a kids and house-share scenario, and when a random chore picker beats a fixed roster.">
+<meta property="og:url" content="https://wheelnamepicker.com.au/guides/chores-without-the-argument">
+<meta property="og:site_name" content="Wheel Name Picker">
+<link rel="stylesheet" href="/assets/value-pages.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Article","name":"Chores Without the Argument: Fair Rotations That Stick","headline":"Chores Without the Argument: Fair Rotations That Stick","description":"Household chore fairness over weeks: rotation maths, a kids and house-share scenario, and when a random chore picker beats a fixed roster.","url":"https://wheelnamepicker.com.au/guides/chores-without-the-argument","author":{"@type":"Person","name":"Emma James"},"datePublished":"2026-12-16","dateModified":"2026-12-16","publisher":{"@id":"https://ascensiondigitalgroup.com/#org"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Wheel Name Picker","item":"https://wheelnamepicker.com.au/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://wheelnamepicker.com.au/guides/"},{"@type":"ListItem","position":3,"name":"Chores Without the Argument: Fair Rotations That Stick","item":"https://wheelnamepicker.com.au/guides/chores-without-the-argument"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"When is a random chore draw better than a rotation?","acceptedAnswer":{"@type":"Answer","text":"For one-off jobs \u2014 who drives to the tip today, who unloads the dishwasher this once \u2014 a quick draw with the chore picker is faster and fair enough. Rotations earn their keep on repeating jobs."}},{"@type":"Question","name":"One housemate is away a lot. How do we keep it fair?","acceptedAnswer":{"@type":"Answer","text":"Swap their weeks rather than skipping them, or reduce their share openly and rebalance the points. The key is that the adjustment is agreed, not silently absorbed by whoever is home."}},{"@type":"Question","name":"What if someone refuses their turn?","acceptedAnswer":{"@type":"Answer","text":"That is a housemate conversation, not a maths problem. The roster's job is to make the pattern visible so the conversation is about facts, not competing memories."}}]}]</script>
+<style id="adg-wheel-shell-fix">
+.hero-logo{width:min(160px,55vw)!important;height:auto!important;object-fit:contain!important;aspect-ratio:auto!important}
+.nav-logo img{width:auto!important;height:44px!important;object-fit:contain!important}
+.usecase-card,.tool-card,.mini-tool-card,.info-card,.card,.panel,.related-card{background:linear-gradient(145deg,rgba(26,26,46,.96),rgba(18,18,30,.96))!important;border-color:rgba(124,58,237,.34)!important;box-shadow:0 8px 28px rgba(0,0,0,.18),0 0 18px rgba(0,212,232,.08),0 0 14px rgba(124,58,237,.08)!important}
+.usecase-card:hover,.tool-card:hover,.mini-tool-card:hover,.info-card:hover,.card:hover,.panel:hover,.related-card:hover{border-color:rgba(0,212,232,.46)!important;box-shadow:0 10px 30px rgba(0,0,0,.22),0 0 22px rgba(0,212,232,.12),0 0 18px rgba(124,58,237,.10)!important}
+button,.mini-btn,.spin-btn,.nav-badge,.rs-support-btn,.email{box-shadow:0 0 16px rgba(124,58,237,.16)}
+.foot-adg-header{width:100%!important;max-width:none!important;text-align:center!important}
+.foot-adg-header a{display:block!important;width:100%!important;max-width:none!important}
+.foot-adg-logo{display:block!important;width:220px!important;max-width:220px!important;max-height:none!important;height:auto!important;object-fit:contain!important;border-radius:12px!important;margin:0 auto 20px!important;filter:drop-shadow(0 0 16px rgba(6,214,255,.3))!important}
+.adg-generated-footer{background:#080811;border-top:1px solid rgba(255,255,255,.08);padding:32px 20px;text-align:center;color:#8b89a8}
+@media(max-width:768px){nav,.card,.tool-card,.info-card,.wheel-wrap{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}.usecase-card,.tool-card,.mini-tool-card,.info-card,.card,.panel,.related-card{box-shadow:0 6px 18px rgba(0,0,0,.18),0 0 10px rgba(124,58,237,.06)!important}button,.mini-btn,.spin-btn,.nav-badge,.rs-support-btn,.email{box-shadow:0 0 10px rgba(124,58,237,.12)}.foot-adg-logo{width:min(220px,70vw)!important;max-width:220px!important}}
+</style>
+</head>
+<body>
+<div class="top"><div class="nav"><a class="brand" href="/">Wheel Name Picker</a><div class="links"><a href="/guides/">Guides</a><a href="/random-number-picker">Number Picker</a><a href="/student-picker">Student Picker</a><a href="/guides/probability-activities">Probability Activities</a></div></div></div>
+<header class="hero">
+<span class="badge">Guide</span>
+<h1>Chores Without the Argument: Fair Rotations That Stick</h1>
+<p>The argument is never really about the bins. It is about whether the same person always ends up with the worst job. A fair rotation answers that question with maths instead of memory.</p>
+</header>
+<p class="byline">By <a href="/about">Emma James</a> · Lockyer Valley, Queensland · Updated 16 December 2026</p>
+<main class="wrap">
+<div class="article" data-guide-update="2026-12-16">
+<section><h2>Fair over a week is not fair over a month</h2>
+<p>Drawing chores at random feels fair on the day. Everyone had the same chance, nobody assigned the bathroom out of spite. But randomness has no memory, so over a month it produces streaks: the same person can draw the bathroom twice running, or dodge it for a month, purely by luck. With four housemates drawing weekly, the chance a given person gets the bathroom again next week is 1 in 4 — 25%. And the chance they never draw it across four weeks is (3/4)⁴, about 31.6%. Nearly a third of the time, someone coasts for a month while someone else scrubs twice. That is how resentment builds even when every draw was honest.</p>
+<p>A rotation fixes this by guaranteeing the spread. Randomness decides the starting order; the roster handles the rest. Use the <a href="/chore-picker">chore picker</a> to draw the first week, then rotate from there.</p></section>
+<figure class="guide-figure">
+<svg viewBox="0 0 480 220" width="100%" height="auto" role="img" aria-label="Diagram of a four-week chore rotation for four housemates">
+<title>Diagram of a four-week chore rotation for four housemates</title>
+<desc>A four-week rotation grid for Alex, Bree, Casey and Dev. Each person does each chore — bathroom, kitchen, bins and floors — exactly once every four weeks, with the bathroom highlighted as it moves from person to person.</desc>
+<rect width="480" height="220" rx="16" fill="#12121e"/>
+<text x="24" y="54" font-size="13" font-weight="bold" fill="#f0eeff">Alex</text><rect x="110" y="34" width="82" height="30" rx="8" fill="#f0c040" stroke="#7c3aed"/><text x="151" y="54" text-anchor="middle" font-size="12" font-weight="bold" fill="#0a0a12">Bathroom</text><rect x="200" y="34" width="82" height="30" rx="8" fill="#25213d" stroke="#7c3aed"/><text x="241" y="54" text-anchor="middle" font-size="12" font-weight="bold" fill="#f0eeff">Kitchen</text><rect x="290" y="34" width="82" height="30" rx="8" fill="#25213d" stroke="#7c3aed"/><text x="331" y="54" text-anchor="middle" font-size="12" font-weight="bold" fill="#f0eeff">Bins</text><rect x="380" y="34" width="82" height="30" rx="8" fill="#25213d" stroke="#7c3aed"/><text x="421" y="54" text-anchor="middle" font-size="12" font-weight="bold" fill="#f0eeff">Floors</text><text x="24" y="94" font-size="13" font-weight="bold" fill="#f0eeff">Bree</text><rect x="110" y="74" width="82" height="30" rx="8" fill="#25213d" stroke="#7c3aed"/><text x="151" y="94" text-anchor="middle" font-size="12" font-weight="bold" fill="#f0eeff">Kitchen</text><rect x="200" y="74" width="82" height="30" rx="8" fill="#25213d" stroke="#7c3aed"/><text x="241" y="94" text-anchor="middle" font-size="12" font-weight="bold" fill="#f0eeff">Bins</text><rect x="290" y="74" width="82" height="30" rx="8" fill="#25213d" stroke="#7c3aed"/><text x="331" y="94" text-anchor="middle" font-size="12" font-weight="bold" fill="#f0eeff">Floors</text><rect x="380" y="74" width="82" height="30" rx="8" fill="#f0c040" stroke="#7c3aed"/><text x="421" y="94" text-anchor="middle" font-size="12" font-weight="bold" fill="#0a0a12">Bathroom</text><text x="24" y="134" font-size="13" font-weight="bold" fill="#f0eeff">Casey</text><rect x="110" y="114" width="82" height="30" rx="8" fill="#25213d" stroke="#7c3aed"/><text x="151" y="134" text-anchor="middle" font-size="12" font-weight="bold" fill="#f0eeff">Bins</text><rect x="200" y="114" width="82" height="30" rx="8" fill="#25213d" stroke="#7c3aed"/><text x="241" y="134" text-anchor="middle" font-size="12" font-weight="bold" fill="#f0eeff">Floors</text><rect x="290" y="114" width="82" height="30" rx="8" fill="#f0c040" stroke="#7c3aed"/><text x="331" y="134" text-anchor="middle" font-size="12" font-weight="bold" fill="#0a0a12">Bathroom</text><rect x="380" y="114" width="82" height="30" rx="8" fill="#25213d" stroke="#7c3aed"/><text x="421" y="134" text-anchor="middle" font-size="12" font-weight="bold" fill="#f0eeff">Kitchen</text><text x="24" y="174" font-size="13" font-weight="bold" fill="#f0eeff">Dev</text><rect x="110" y="154" width="82" height="30" rx="8" fill="#25213d" stroke="#7c3aed"/><text x="151" y="174" text-anchor="middle" font-size="12" font-weight="bold" fill="#f0eeff">Floors</text><rect x="200" y="154" width="82" height="30" rx="8" fill="#f0c040" stroke="#7c3aed"/><text x="241" y="174" text-anchor="middle" font-size="12" font-weight="bold" fill="#0a0a12">Bathroom</text><rect x="290" y="154" width="82" height="30" rx="8" fill="#25213d" stroke="#7c3aed"/><text x="331" y="174" text-anchor="middle" font-size="12" font-weight="bold" fill="#f0eeff">Kitchen</text><rect x="380" y="154" width="82" height="30" rx="8" fill="#25213d" stroke="#7c3aed"/><text x="421" y="174" text-anchor="middle" font-size="12" font-weight="bold" fill="#f0eeff">Bins</text>
+<text x="240" y="205" text-anchor="middle" font-size="14" fill="#f0eeff">4 people × 4 chores: everyone does everything once per cycle</text>
+</svg>
+<figcaption>A four-week rotation means the bathroom job visits everyone exactly once per cycle — no luck, no arguments. Diagram by Emma James.</figcaption>
+</figure>
+<section><h2>The rotation maths</h2>
+<p>Take a house-share in Gatton with four adults and four weekly jobs: bathroom, kitchen, bins and floors. A four-week rotation means each person does each job exactly once per cycle. Across a year, the bathroom comes around 52 times, and 52 divided by 4 is 13 — so each housemate cleans it 13 times a year. Nobody has to keep a tally or trust anyone's memory; the roster is the receipt.</p>
+<p>Daily jobs need a slightly different sum. Three kids sharing the nightly bin run cannot split seven nights evenly in one week. Stretch the cycle: over three weeks there are 21 nights, and 21 divided by 3 is 7 nights each. Whenever numbers refuse to divide neatly, lengthen the cycle until they do. The <a href="/weekday-picker">weekday picker</a> can assign the starting night so the first turn is not argued over either.</p></section>
+<section><h2>Weighting jobs honestly</h2>
+<p>Not all chores are equal, and pretending otherwise breaks rotations. Ten minutes of bins is not an hour of bathroom. Two honest fixes: bundle small jobs together until bundles feel roughly even, or give jobs points — bins 2, kitchen 3, floors 4, bathroom 5 — and balance points across the cycle instead of job counts. What matters is agreeing the weights together before the roster starts, not litigating them after someone draws the bathroom.</p>
+<ul>
+<li><strong>Agree the job list and weights first</strong>, while nobody knows their draw yet.</li>
+<li><strong>Draw the starting order at random</strong> so nobody is handed the worst first week.</li>
+<li><strong>Publish the roster</strong> on the fridge or in the group chat, where memory cannot edit it.</li>
+<li><strong>Allow swaps, recorded.</strong> Swapping weeks is fine; quietly vanishing from your week is not.</li>
+</ul></section>
+<section><h2>Kids, fairness and the long game</h2>
+<p>For children, the rotation teaches something a random draw cannot: turns come around, including the unpopular ones, and the system is not personal. Younger kids can start with two jobs and a parent; the principle scales. If a child is sick or away, their turn swaps rather than disappears, which keeps the maths intact and models how adults handle rosters at work. For picking who goes first at games or reading time, our guide to <a href="/guides/classroom-fair-picking">classroom fair picking</a> has the same turn-taking logic.</p></section>
+<section><h2>Frequently asked questions</h2>
+<h3>When is a random chore draw better than a rotation?</h3>
+<p>For one-off jobs — who drives to the tip today, who unloads the dishwasher this once — a quick draw with the chore picker is faster and fair enough. Rotations earn their keep on repeating jobs.</p>
+<h3>One housemate is away a lot. How do we keep it fair?</h3>
+<p>Swap their weeks rather than skipping them, or reduce their share openly and rebalance the points. The key is that the adjustment is agreed, not silently absorbed by whoever is home.</p>
+<h3>What if someone refuses their turn?</h3>
+<p>That is a housemate conversation, not a maths problem. The roster's job is to make the pattern visible so the conversation is about facts, not competing memories.</p></section>
+<section><h2>Try it</h2><div class="cards">
+<a class="card" href="/chore-picker">Chore Picker<span>Draw this week's jobs or the starting order.</span></a>
+<a class="card" href="/weekday-picker">Weekday Picker<span>Assign jobs and turns to days of the week.</span></a>
+<a class="card" href="/guides/fair-team-picking">Fair Team Picking<span>The same fairness logic, applied to sport.</span></a>
+</div></section>
+</div>
+</main>
+<footer class="footer"><div class="foot-adg-header" data-adg-approved-footer="true" style="text-align:center;margin:0 auto 24px">
+<a href="https://ascensiondigitalgroup.com" target="_blank" rel="noopener"><img src="/assets/perf/ascension-digital.webp" alt="Ascension Digital Group" class="foot-adg-logo" width="440" height="440" loading="lazy" decoding="async"></a>
+<p class="foot-adg-tagline">Part of the Ascension Digital Group ecosystem</p>
+</div><a href="/guides/">Guides</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/contact/">Contact</a><p>© 2026 Wheel Name Picker · Ascension Digital Group</p><div class="foot-adg-downloads" style="display:flex;justify-content:center;margin:18px auto"><a href="https://ascensiondigitalgroup.com" target="_blank" rel="noopener" title="ADG Downloads" data-adg-downloads="true"><img src="/assets/perf/logo-adg-downloads.webp" alt="ADG Downloads" width="52" height="52" loading="lazy" decoding="async"></a></div></footer>
+</body>
+</html>
