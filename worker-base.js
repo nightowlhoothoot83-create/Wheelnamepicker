@@ -3,7 +3,9 @@ const CLEAN_TOOL_ROUTES = new Set([
   "/coin-toss", "/dice-roller", "/lucky-dip", "/random-number-picker", "/student-picker",
   "/team-picker", "/chore-picker", "/dinner-picker", "/yes-no-picker", "/weekday-picker",
   "/colour-picker", "/picture-picker", "/activity-picker", "/guides/random-selection",
-  "/guides/classroom-fair-picking", "/guides/probability-activities"
+  "/guides/classroom-fair-picking", "/guides/probability-activities",
+  "/guides/fair-team-picking", "/guides/raffles-and-lucky-dips-fairly",
+  "/guides/decision-fatigue-and-random-pickers", "/guides/chores-without-the-argument"
 ]);
 const APPROVED_ADG_LOGO = "/assets/perf/ascension-digital.webp";
 
