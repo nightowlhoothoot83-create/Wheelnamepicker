@@ -3,6 +3,8 @@
   var key = "cookieConsent";
 
   function loadAds() {
+    /* No ad slots on this screen (utility/thin pages): do not load AdSense at all. */
+    if (!document.querySelector('ins.adsbygoogle')) return;
     if (document.querySelector('script[src*="pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"]')) return;
     var script = document.createElement("script");
     script.async = true;
