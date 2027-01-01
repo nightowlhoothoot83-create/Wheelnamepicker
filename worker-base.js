@@ -50,7 +50,8 @@ function repairToolCardTargets(html) {
     {re:/team\s*picker|group\s*maker/i, href:'/team-picker'},
     {re:/wheel\s*(?:spinner|name\s*picker)|name\s*spinner|spinner/i, href:'/'}
   ];
-  return html.replace(/<a\b([^>]*)href=["'][^"']*["']([^>]*)>([\s\S]*?)<\/a>/gi, (whole, before, after, inner) => {
+  return html.replace(/<a\b([^>]*)href=["']([^"']*)["']([^>]*)>([\s\S]*?)<\/a>/gi, (whole, before, href, after, inner) => {
+    if (href.startsWith('/guides/')) return whole;
     const text = inner.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
     for (const route of routes) {
       if (route.re.test(text) && /(?:tool|card|usecase|mini|mode|related|shortcut)/i.test(`${before} ${after}`)) {
